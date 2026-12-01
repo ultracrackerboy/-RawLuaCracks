@@ -9,7 +9,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
 local HttpService = game:GetService("HttpService")
 
-if game.GameId ~= 10774204862 then
+if game.GameId ~= 98979169190595 then
 	warn("[Zinoos hub] This only runs in Volley Bomb.")
 	return
 end
